@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simone's Blog</title>
+  
+    <link rel="icon" href="favicon.ico">
+    <link bootstrap rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css">
+    <link rel="javascript" href="Main.js">
+</head>
+
+<body style="background-color:powderblue;">
+    
+    <nav class="navbar navbar-expand-lg bg-body-tertiary">
+  <div class="container-fluid">
+    <a class="navbar-brand" href="#">Simone's Blog</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav">
+        <li class="nav-item">
+          <a class="nav-link active" aria-current="page" href="#">Home</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#">Dj-Diver</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#">Toilette Race</a>
+        </li>
+        
+      </ul>
+    </div>
+  </div>
+</nav>
+    <h1>Welcome to my blog here i'publish my journey</h1>
+    <p>02/02/2026
+        <br>
+Today me and some guys from my course we started thinking about a game jam, we put some ideas on the table. Brainstorming 
+<br>
+Let's see what will happen.
+<br>
+07/02/2026
+<br>
+Today we created the raw structure of our game, me and another crazy musician, we added our soundtracks.
+Palette
+<br>
+Daniel: Senior Software Engineer
+
+<br>
+We used as our main game engine Godot, an open source one.
+<br>
+Art Director: Anna Ruini
+<br>
+Animation Frame Engineer
+<br>
+That's our main character. A Diver! 
+<br>
+She started from scratch and that is the raw draft:
+
+<div class="image-wrapper">
+  <img 
+    src="https://raw.githubusercontent.com/Capodivento/Simone-s-Portfolio/main/unnamed.jpg" 
+    alt="Portfolio Image"
+    class="cool-image"
+  />
+  <div class="image-overlay">
+    <a href="#" class="cv-btn">
+
+    </a>
+  </div>
+</div>
+<br>
+That is the our Diver complete set of animations:
+<div class="image-wrapper">
+  <img 
+    src="https://raw.githubusercontent.com/Capodivento/Simone-s-Portfolio/main/unnamed%20(2).jpg"
+    alt="Portfolio Image"
+    class="cool-image"
+  />
+  <div class="image-overlay">
+    <a href="#" class="cv-btn"></a>
+  </div>
+</div>
+
+
+
+
+
+
+
+
+Obeid: consultant while being a father.
+<br>
+
+Gianmarco: our level designer on a whiteboard created this:
+
+<div class="image-wrapper">
+  <img 
+    src="https://raw.githubusercontent.com/Capodivento/Simone-s-Portfolio/main/unnamed%20(3).jpg"
+    alt="Portfolio Image"
+    class="cool-image"
+  />
+  <div class="image-overlay">
+    <a href="#" class="cv-btn"></a>
+  </div>
+</div>
+<br>
+
+<div class="image-wrapper">
+  <img 
+    src="https://raw.githubusercontent.com/Capodivento/Simone-s-Portfolio/main/unnamed%20(1).jpg"
+    alt="Portfolio Image"
+    class="cool-image"
+  />
+  <div class="image-overlay">
+    <a href="#" class="cv-btn"></a>
+  </div>
+</div>
+<br>
+
+
+Davide Bovo: Consultant
+<br>
+
+Simone Capodivento: Sound Engineer, sfx engineer
+<br>
+Lorenza badia: Sound Engineer, Character  designer Engineer.
+<br>
+Cristian Giorgi: Consultant
+<br>
+
+
+
+
+Our designer started from the idea of a small diver called  Dj Boomer 
+ <a href=""
+               target="_blank" rel="noopener noreferrer" class="cv-btn">
+                <i class="fas fa-file-pdf" style="margin-right:0.5rem;"></i>   
+            </a>
+
+<br>
+Idea of the level design
+<a href=""
+               target="_blank" rel="noopener noreferrer" class="cv-btn">
+                <i class="fas fa-file-pdf" style="margin-right:0.5rem;"></i> 
+            </a>
+
+<br>
+That is the endgame:
+<div class="image-wrapper">
+  <img 
+    src="https://raw.githubusercontent.com/Capodivento/Simone-s-Portfolio/main/unnamed%20(5).png"
+    alt="Portfolio Image"
+    class="cool-image"
+  />
+  <div class="image-overlay">
+    <a href="#" class="cv-btn"></a>
+  </div>
+</div>
+
+<br>
+That is the end credits:
+<div class="image-wrapper">
+  <img 
+    src="https://raw.githubusercontent.com/Capodivento/Simone-s-Portfolio/main/unnamed%20(6).png"
+    alt="Portfolio Image"
+    class="cool-image"
+  />
+  <div class="image-overlay">
+    <a href="#" class="cv-btn"></a>
+  </div>
+</div>
+<br>
+
+Final game here:<a href="https://j3ycen.itch.io/dj-diver" target="_blank" rel="noopener noreferrer"> Link</a><br>
+
+
+
+
+
+Many thanks!
+
+
+</body>
+
+
+</html>
